@@ -5,7 +5,12 @@ RMI, REST, SOAP (JAX-WS) et XML-RPC. Chaque architecture est isolée dans son
 propre package et expose la même fonctionnalité (envoyer un message, récupérer
 les messages depuis un index donné).
 
-Projet réalisé par le groupe **M2 SRT GLSI**.
+Projet réalisé par le groupe **M2 SRT & GLSI** :
+Membre 1 : Mamadou Abdoul Hamid Diallo  M2GLSI
+Membre 2 : Aminata BA   M2GLSI
+Membre 3 : Die SYLLA  M2GLSI
+Membre 4 : Hamit Amir MAHAMAT M2 SRT
+
 
 ## Prérequis
 
